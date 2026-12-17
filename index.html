@@ -17,18 +17,45 @@ h1{font-size:clamp(2.2rem,6vw,3.8rem);line-height:1.1;letter-spacing:-.03em;marg
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:20px}
 .box,figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
 figcaption{margin-top:12px;line-height:1.5}figcaption b,figcaption span{display:block}
-footer{padding:28px 0;color:var(--mut)}
-@media(max-width:700px){.hero{grid-template-columns:1fr;padding:40px 0}}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:end;padding:80px 0}
+.contact h3{font-size:clamp(1.6rem,3.5vw,2.3rem);line-height:1.25;margin:24px 0 12px}
+.contact ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.contact li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;padding:16px 0;border-bottom:1px solid var(--line)}
+.contact li span{color:var(--mut)}.contact li a{color:var(--ink);font-weight:700;text-decoration:none;overflow-wrap:anywhere}
+footer{display:flex;justify-content:space-between;gap:16px;padding:28px 0;color:var(--mut);border-top:1px solid var(--line)}
+@media(max-width:700px){.hero{grid-template-columns:1fr;padding:40px 0}.contact{grid-template-columns:1fr;gap:24px}}
 </style></head><body>
-<header><nav class="w"><strong>Silverio Jr.</strong><a href="#about">About</a><a href="#skills">Skills</a><a href="#volunteer">Volunteer</a><a href="#certificates">Certificates</a><button id="t" type="button">Light / dark</button></nav></header>
+<header><nav class="w"><strong>Silverio Jr.</strong><a href="#about">About</a><a href="#skills">Skills</a><a href="#volunteer">Volunteer</a><a href="#certificates">Certificates</a><a href="#contact">Contact</a><button id="t" type="button">Light / dark</button></nav></header>
 <main class="w">
 <div class="hero"><div><h1>Hi, I’m Silverio M. Laspoña Jr.</h1><p>I keep learning about secure software, cybersecurity, UI and UX, and smart devices, and I volunteer in the tech community.</p><a class="btn main" href="#certificates">View certificates</a><a class="btn" href="#volunteer">Volunteer work</a></div>
 <img src="images/profile.jpg" alt="Portrait of Silverio M. Laspoña Jr."></div>
+
 <section id="about"><h2>About me</h2><p>I’m interested in building technology that is useful and safe. In 2026 I joined online webinars on software security, cybersecurity, interface design and the ESP8266.</p></section>
-<section id="skills"><h2>What I’ve been learning</h2><div class="grid"><div class=box><h3>Secure development</h3><p>Secure programming, API security and cyber defense</p></div><div class=box><h3>Cybersecurity</h3><p>Protecting data for people and businesses</p></div><div class=box><h3>UI and UX</h3><p>Designing interfaces for web developers</p></div><div class=box><h3>IoT</h3><p>Smart project ideas with the ESP8266</p></div></div></section>
+
+<section id="skills"><h2>What I’ve been learning</h2><div class="grid">
+<div class="box"><h3>Secure development</h3><p>Secure programming, API security and cyber defense</p></div>
+<div class="box"><h3>Cybersecurity</h3><p>Protecting data for people and businesses</p></div>
+<div class="box"><h3>UI and UX</h3><p>Designing interfaces for web developers</p></div>
+<div class="box"><h3>IoT</h3><p>Smart project ideas with the ESP8266</p></div>
+</div></section>
+
 <section id="volunteer"><h2>Software Freedom Day volunteer</h2><p>I served as one of the volunteers at an organized Software Freedom Day (SFD) event.</p><img src="images/sfd.jpg" alt="Volunteers preparing materials at a registration table"></section>
-<section id="certificates"><h2>Certificates</h2><p>Select a certificate to view it full size.</p><div class="grid"><figure><a href="images/secure.jpg" target="_blank" rel="noopener"><img src="images/secure.jpg" alt="Certificate: Secure Software Development: Programming, API Security, and Cyber Defense" loading="lazy"></a><figcaption><b>Secure Software Development: Programming, API Security, and Cyber Defense</b><span>Ethel Programming Computer Programming Services, November 9, 2026</span></figcaption></figure><figure><a href="images/cyber.jpg" target="_blank" rel="noopener"><img src="images/cyber.jpg" alt="Certificate: Cybersecurity Essentials: Protect Your Data. Secure Your Business." loading="lazy"></a><figcaption><b>Cybersecurity Essentials: Protect Your Data. Secure Your Business.</b><span>MV Consultancy, November 7, 2026</span></figcaption></figure><figure><a href="images/esp8266.jpg" target="_blank" rel="noopener"><img src="images/esp8266.jpg" alt="Certificate: ESP8266: Power-Up, Turning Ideas Into Smart Projects" loading="lazy"></a><figcaption><b>ESP8266: Power-Up, Turning Ideas Into Smart Projects</b><span>Ethel Programming Computer Programming Services, September 9, 2026</span></figcaption></figure><figure><a href="images/uiux.jpg" target="_blank" rel="noopener"><img src="images/uiux.jpg" alt="Certificate: UI and UX for Web Developers" loading="lazy"></a><figcaption><b>UI and UX for Web Developers</b><span>Ethel Programming Computer Programming Services, September 9, 2026</span></figcaption></figure></div></section>
-</main><footer class="w">© 2026 Silverio M. Laspoña Jr.</footer>
+
+<section id="certificates"><h2>Certificates</h2><p>Select a certificate to view it full size.</p><div class="grid">
+<figure><a href="images/secure.jpg" target="_blank" rel="noopener"><img src="images/secure.jpg" alt="Secure Software Development certificate"></a><figcaption><b>Secure Software Development: Programming, API Security, and Cyber Defense</b><span>Ethel Programming Computer Programming Services, November 9, 2026</span></figcaption></figure>
+<figure><a href="images/cyber.jpg" target="_blank" rel="noopener"><img src="images/cyber.jpg" alt="Cybersecurity Essentials certificate"></a><figcaption><b>Cybersecurity Essentials: Protect Your Data. Secure Your Business.</b><span>MV Consultancy, November 7, 2026</span></figcaption></figure>
+<figure><a href="images/esp8266.jpg" target="_blank" rel="noopener"><img src="images/esp8266.jpg" alt="ESP8266 certificate"></a><figcaption><b>ESP8266: Power-Up, Turning Ideas Into Smart Projects</b><span>Ethel Programming Computer Programming Services, September 9, 2026</span></figcaption></figure>
+<figure><a href="images/uiux.jpg" target="_blank" rel="noopener"><img src="images/uiux.jpg" alt="UI and UX certificate"></a><figcaption><b>UI and UX for Web Developers</b><span>Ethel Programming Computer Programming Services, September 9, 2026</span></figcaption></figure>
+</div></section>
+
+<section id="contact" class="contact"><div><h2>Get in touch</h2><h3>Have a project or opportunity in mind?</h3><p>I’m interested in secure software, web design and smart device projects. Feel free to reach out.</p></div>
+<ul>
+<li><span>Email</span><a href="mailto:tawinlaspona@gmail.com">tawinlaspona@gmail.com</a></li>
+<li><span>Phone</span><a href="tel:+639751761474">+63 975 176 1474</a></li>
+<li><span>Facebook</span><a href="https://www.facebook.com/tawin.laspona" target="_blank" rel="noopener">Connect on Facebook ↗</a></li>
+</ul></section>
+</main>
+<footer class="w"><span>© 2026 Silverio M. Laspoña Jr.</span><a href="#">Back to top ↑</a></footer>
 <script>
 const r=document.documentElement;let s;try{s=localStorage.getItem('theme')}catch(e){}
 r.dataset.theme=s||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');
