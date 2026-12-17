@@ -1,0 +1,36 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Silverio M. Laspoña Jr. | Portfolio</title><meta name="description" content="Portfolio of Silverio M. Laspoña Jr.: certificates, learning areas and volunteer work.">
+<style>
+:root{--bg:#f7f8fa;--card:#fff;--ink:#172331;--mut:#5f6c7a;--line:#dfe5ec;--ac:#225fa8}
+:root[data-theme=dark]{--bg:#101820;--card:#17232e;--ink:#f1f5f8;--mut:#b2bfca;--line:#30414f;--ac:#8fbdfa}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 -apple-system,"Segoe UI",Arial,sans-serif}
+.w{width:min(1080px,100% - 40px);margin:auto}img{max-width:100%;display:block}a{color:var(--ac)}
+header{position:sticky;top:0;z-index:2;background:var(--card);border-bottom:1px solid var(--line)}
+nav{display:flex;flex-wrap:wrap;gap:6px 20px;align-items:center;padding:14px 0}nav a{color:var(--ink);text-decoration:none;font-size:14px}nav strong{margin-right:auto}
+button{background:none;color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:6px 12px;cursor:pointer}
+.hero{display:grid;grid-template-columns:1.3fr 1fr;gap:48px;align-items:center;padding:72px 0}
+h1{font-size:clamp(2.2rem,6vw,3.8rem);line-height:1.1;letter-spacing:-.03em;margin:0 0 16px}h2{font-size:1.8rem}h3{margin:0;font-size:1.05rem}
+.hero img{border-radius:24px;border:1px solid var(--line)}p,figcaption span{color:var(--mut)}
+.btn{display:inline-block;padding:11px 20px;border-radius:8px;border:1px solid var(--ac);text-decoration:none;margin-right:8px}
+.main{background:var(--ac);color:var(--bg)}section{padding:48px 0;border-top:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:20px}
+.box,figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+figcaption{margin-top:12px;line-height:1.5}figcaption b,figcaption span{display:block}
+footer{padding:28px 0;color:var(--mut)}
+@media(max-width:700px){.hero{grid-template-columns:1fr;padding:40px 0}}
+</style></head><body>
+<header><nav class="w"><strong>Silverio Jr.</strong><a href="#about">About</a><a href="#skills">Skills</a><a href="#volunteer">Volunteer</a><a href="#certificates">Certificates</a><button id="t" type="button">Light / dark</button></nav></header>
+<main class="w">
+<div class="hero"><div><h1>Hi, I’m Silverio M. Laspoña Jr.</h1><p>I keep learning about secure software, cybersecurity, UI and UX, and smart devices, and I volunteer in the tech community.</p><a class="btn main" href="#certificates">View certificates</a><a class="btn" href="#volunteer">Volunteer work</a></div>
+<img src="images/profile.jpg" alt="Portrait of Silverio M. Laspoña Jr."></div>
+<section id="about"><h2>About me</h2><p>I’m interested in building technology that is useful and safe. In 2026 I joined online webinars on software security, cybersecurity, interface design and the ESP8266.</p></section>
+<section id="skills"><h2>What I’ve been learning</h2><div class="grid"><div class=box><h3>Secure development</h3><p>Secure programming, API security and cyber defense</p></div><div class=box><h3>Cybersecurity</h3><p>Protecting data for people and businesses</p></div><div class=box><h3>UI and UX</h3><p>Designing interfaces for web developers</p></div><div class=box><h3>IoT</h3><p>Smart project ideas with the ESP8266</p></div></div></section>
+<section id="volunteer"><h2>Software Freedom Day volunteer</h2><p>I served as one of the volunteers at an organized Software Freedom Day (SFD) event.</p><img src="images/sfd.jpg" alt="Volunteers preparing materials at a registration table"></section>
+<section id="certificates"><h2>Certificates</h2><p>Select a certificate to view it full size.</p><div class="grid"><figure><a href="images/secure.jpg" target="_blank" rel="noopener"><img src="images/secure.jpg" alt="Certificate: Secure Software Development: Programming, API Security, and Cyber Defense" loading="lazy"></a><figcaption><b>Secure Software Development: Programming, API Security, and Cyber Defense</b><span>Ethel Programming Computer Programming Services, November 9, 2026</span></figcaption></figure><figure><a href="images/cyber.jpg" target="_blank" rel="noopener"><img src="images/cyber.jpg" alt="Certificate: Cybersecurity Essentials: Protect Your Data. Secure Your Business." loading="lazy"></a><figcaption><b>Cybersecurity Essentials: Protect Your Data. Secure Your Business.</b><span>MV Consultancy, November 7, 2026</span></figcaption></figure><figure><a href="images/esp8266.jpg" target="_blank" rel="noopener"><img src="images/esp8266.jpg" alt="Certificate: ESP8266: Power-Up, Turning Ideas Into Smart Projects" loading="lazy"></a><figcaption><b>ESP8266: Power-Up, Turning Ideas Into Smart Projects</b><span>Ethel Programming Computer Programming Services, September 9, 2026</span></figcaption></figure><figure><a href="images/uiux.jpg" target="_blank" rel="noopener"><img src="images/uiux.jpg" alt="Certificate: UI and UX for Web Developers" loading="lazy"></a><figcaption><b>UI and UX for Web Developers</b><span>Ethel Programming Computer Programming Services, September 9, 2026</span></figcaption></figure></div></section>
+</main><footer class="w">© 2026 Silverio M. Laspoña Jr.</footer>
+<script>
+const r=document.documentElement;let s;try{s=localStorage.getItem('theme')}catch(e){}
+r.dataset.theme=s||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');
+document.getElementById('t').onclick=()=>{const n=r.dataset.theme==='dark'?'light':'dark';r.dataset.theme=n;try{localStorage.setItem('theme',n)}catch(e){}};
+</script></body></html>
